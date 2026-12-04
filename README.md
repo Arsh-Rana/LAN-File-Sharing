@@ -6,6 +6,7 @@
 [![Networking](https://img.shields.io/badge/Networking-TCP%20Sockets-brightgreen.svg)]()
 [![Architecture](https://img.shields.io/badge/Architecture-Layered%20MVC-purple.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE-APACHE)
 
 A robust, multi-threaded Desktop Client-Server **LAN File Sharing Application** built using **Java (Swing & AWT)**, **Socket Networking**, **Multithreading**, and **JDBC with MySQL**.
 
@@ -165,6 +166,7 @@ The application adopts a clean **Layered MVC (Model-View-Controller)** architect
 ├── run-client.sh                           # Linux / macOS client runner
 ├── .gitignore                              # Git exclusion rules
 ├── LICENSE                                 # MIT License
+├── LICENSE-APACHE                          # Apache License 2.0
 └── README.md                               # Project documentation
 ```
 
@@ -276,4 +278,4 @@ run-client.bat
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details. Developed for educational and academic demonstration purposes.
+This project is dual-licensed under the **MIT License** ([LICENSE](LICENSE)) and the **Apache License 2.0** ([LICENSE-APACHE](LICENSE-APACHE)). You may choose either license. Developed for educational and academic demonstration purposes.
