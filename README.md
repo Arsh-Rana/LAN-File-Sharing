@@ -5,6 +5,7 @@
 [![Database](https://img.shields.io/badge/Database-MySQL%20%7C%20JDBC-00758F.svg)](https://www.mysql.com/)
 [![Networking](https://img.shields.io/badge/Networking-TCP%20Sockets-brightgreen.svg)]()
 [![Architecture](https://img.shields.io/badge/Architecture-Layered%20MVC-purple.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A robust, multi-threaded Desktop Client-Server **LAN File Sharing Application** built using **Java (Swing & AWT)**, **Socket Networking**, **Multithreading**, and **JDBC with MySQL**.
 
@@ -163,6 +164,7 @@ The application adopts a clean **Layered MVC (Model-View-Controller)** architect
 ├── run-client.bat                          # Windows client runner
 ├── run-client.sh                           # Linux / macOS client runner
 ├── .gitignore                              # Git exclusion rules
+├── LICENSE                                 # MIT License
 └── README.md                               # Project documentation
 ```
 
@@ -274,4 +276,4 @@ run-client.bat
 
 ## 📄 License
 
-This project is developed for educational and academic demonstration purposes. Free to use and modify.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details. Developed for educational and academic demonstration purposes.
